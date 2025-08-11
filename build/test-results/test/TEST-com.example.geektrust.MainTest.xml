@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.geektrust.MainTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2022-12-12T10:55:57" hostname="IN-5CG1416CVG" time="0.142">
+  <properties/>
+  <testcase name="testAddSubscription()" classname="com.example.geektrust.MainTest" time="0.075"/>
+  <testcase name="testPrintRenewalDetails()" classname="com.example.geektrust.MainTest" time="0.016"/>
+  <testcase name="testReadInputAddTopUp()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testReadInputPrintRenewalDetails()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testStartSubscription()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testAddTopUp()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testPrintRenewalDetailsTenDevice()" classname="com.example.geektrust.MainTest" time="0.005"/>
+  <testcase name="testAddTopUpDuplicateTopUpInvalidDate()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testReadInputAddSubscription()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testPrintRenewalDetailsError()" classname="com.example.geektrust.MainTest" time="0.001"/>
+  <testcase name="testStartSubscriptionInvalidDate()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testAddTopUpDuplicateTopUp()" classname="com.example.geektrust.MainTest" time="0.001"/>
+  <testcase name="testReadInputStartSubscription()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testPrintRenewalDetailsWithoutStartDate()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testAddSubscriptionDuplicateCategory()" classname="com.example.geektrust.MainTest" time="0.004"/>
+  <system-out><![CDATA[RENEWAL_REMINDER	MUSIC	10-03-2022
+RENEWAL_REMINDER	VIDEO	10-05-2022
+RENEWAL_REMINDER	PODCAST	10-03-2022
+RENEWAL_AMOUNT	750
+SUBSCRIPTIONS_NOT_FOUND
+RENEWAL_REMINDER	MUSIC	10-03-2022
+RENEWAL_REMINDER	VIDEO	10-05-2022
+RENEWAL_REMINDER	PODCAST	10-03-2022
+RENEWAL_AMOUNT	900
+SUBSCRIPTIONS_NOT_FOUND
+ADD_SUBSCRIPTION_FAILED	INVALID_DATE
+ADD_TOPUP_FAILED	SUBSCRIPTIONS_NOT_FOUND
+SUBSCRIPTIONS_NOT_FOUND
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
